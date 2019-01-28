@@ -1,8 +1,6 @@
-Version control
-Release management
-Distribution
-Issue label glossary
-Standards
-PR review guidelines
-PR review checklist
-Communication channels
+[Version control](https://github.com/GSA/code-gov-front-end/wiki/Version-control)  
+[Release management](https://github.com/GSA/code-gov-front-end/wiki/Release-management)  
+[Issue label glossary](https://github.com/GSA/code-gov-front-end/wiki/Issue-label-glossary)  
+[Developer guidelines](https://github.com/GSA/code-gov-front-end/wiki/Developer-guidelines)  
+[PR review](https://github.com/GSA/code-gov-front-end/wiki/Pull-requests)  
+[Communication channels](https://github.com/GSA/code-gov-front-end/wiki/Communication-channels)  
