@@ -48,7 +48,7 @@ Technically, the release of the Code.gov core front-end code "lives" in 2 places
     1. Branch off `master`:
 
             git fetch origin
-            git checkout -b feature-foo origin/develop
+            git checkout -b feature-foo origin/master
 
     2. Name your branch pretty much anything except `master`, `federalist-`, or
     with the `release-` or `hotfix-` prefix. Suggested prefixes include
