@@ -33,7 +33,7 @@ form `major.minor.patch`, where:
 
 Technically, the release of the Code.gov core front-end code "lives" in 2 places:
 
-1. GitHub as a [tag]([https://git-scm.com/book/en/v2/Git-Basics-Tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging)) and corresponding [release]([https://github.com/GSA/code-gov-front-end/releases](https://github.com/GSA/code-gov-front-end/releases))
+1. GitHub as a [tag]([https://git-scm.com/book/en/v2/Git-Basics-Tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging)) and corresponding [release](https://github.com/GSA/code-gov-front-end/releases)
 2. On [npm](https://docs.npmjs.com/about-npm/index.html) as a release of the [`code-gov-front-end` package](https://www.npmjs.com/settings/code.gov/packages) with the same version number as the GitHub release
 
 ## Release process
@@ -116,6 +116,7 @@ Technically, the release of the Code.gov core front-end code "lives" in 2 places
 ### Publicize the release
 
 - [ ]  Post a message in the `#code-gov-partners` Slack channel linking to the release. Pin the message to the channel.
+- [ ] Post a message to the code@gsa.gov listserv.
 
 ---
 
