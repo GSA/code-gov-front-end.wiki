@@ -47,7 +47,7 @@ Technically, the release of the Code.gov core front-end code "lives" in 2 places
 - When introducing a change (feature, bug fix, etc.):
     1. Branch off `master`:
 
-            git fetch origin
+            git pull origin master
             git checkout -b feature-foo origin/master
 
     2. Name your branch pretty much anything except `master`, `federalist-`, or
@@ -62,36 +62,43 @@ Technically, the release of the Code.gov core front-end code "lives" in 2 places
 ### Before you get started
 
 - [ ]  Run `npm run update-data` and commit the changes. This will update the filtering options for the new release if changes were made.
+- [ ]  Generate a new [sitemap](https://github.com/GSA/code-gov-site-map-generator).
+- [ ]  Update any other [`code-gov-front-end`](FYI, I added the `code-gov-front-end` GitHub tag to some projects to more easily surface these repos.
+https://github.com/topics/code-gov-front-end) components as needed.
 - [ ]  Close all running processes in the terminal.
 
 ### Create the release branch
 
 - [ ]  Determine if the version is a **patch** (`#.#.#`), **minor** (`#.#.0`), or **major** (`#.0.0`) version
-- [ ]  Branch off master and use the branch name format `release-{{ version }}`
+- [ ]  Branch off master and use the branch name format `release-{{ version }}`:
 
-    git pull origin
-    git checkout -b release-{{ version }} origin/master
+             git pull origin master
+             git checkout -b release-{{ version }} origin/master
+Example `> git checkout -b release-0.0.7`
 
 ---
 
 ### Version the release with `npm`
 
-`npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch.
+`npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch. See the [`npm publish`](https://docs.npmjs.com/cli/publish) documentation for additional options.
 
 - [ ]  **For prerelease releases:** Run `npm version prerelease --no-tag`.
 - [ ]  **For patch releases:** Run `npm version patch --no-tag`.
 - [ ]  **For minor releases:** Run `npm version minor --no-tag`.
 - [ ]  **For major releases:** Run `npm version major --no-tag`.
 
+This bumps the version number in `package.json` and commits that change. It should echo back the new version number to your terminal command line. `git log` should show that new commit.
+
 ---
 
 ### Deploy the release
 
 - [ ]  Push the version branch up to GitHub
+- [ ]  Merge `release-{{ version }}` back in to the `master` branch
 - [ ]  Execute `CODE_GOV_API_KEY='OC457325hyT6DpFm5HBBZ1i8SR6gtp5U2CdqtHZQ' npm run deploy-to-production` to publish `federalist-prod` and deploy to production
 - [ ]  Wait for the deployment success message in your terminal
-- [ ]  Check that Federalist deployed the new release's site
-- [ ]  Merge `release-{{ version }}` back in to the `master` branch
+- [ ]  Check that [Federalist](https://federalistapp.18f.gov) deployed the new release's site
+
 
 ---
 
@@ -115,6 +122,7 @@ Technically, the release of the Code.gov core front-end code "lives" in 2 places
 
 ### Publicize the release
 
+- [ ]  Post a message in the `#code-gov-team` Slack channel linking to the release.
 - [ ]  Post a message in the `#code-gov-partners` Slack channel linking to the release. Pin the message to the channel.
 - [ ] Post a message to the code@gsa.gov listserv.
 
