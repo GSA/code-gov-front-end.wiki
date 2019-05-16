@@ -107,6 +107,12 @@ This bumps the version number in `package.json` and commits that change. It shou
 - [ ]  Run 'npm publish' to release the package to the npm directory
 - [ ]  Check that the new release was published to [npm](https://www.npmjs.com/settings/code.gov/packages)
 
+If you get the following error then run `npm login` to authenticate to npm.  
+
+     npm ERR! publish Failed PUT 401  
+     npm ERR! code E401  
+     npm ERR! You must be logged in to publish packages.
+
 ---
 
 ### Create the release in GitHub
