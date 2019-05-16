@@ -63,8 +63,7 @@ Technically, the release of the Code.gov core front-end code "lives" in 2 places
 
 - [ ]  Run `npm run update-data` and commit the changes. This will update the filtering options for the new release if changes were made.
 - [ ]  Generate a new [sitemap](https://github.com/GSA/code-gov-site-map-generator).
-- [ ]  Update any other [`code-gov-front-end`](FYI, I added the `code-gov-front-end` GitHub tag to some projects to more easily surface these repos.
-https://github.com/topics/code-gov-front-end) components as needed.
+- [ ]  Update any other [`code-gov-front-end`](https://github.com/topics/code-gov-front-end) components as needed.
 - [ ]  Close all running processes in the terminal.
 
 ### Create the release branch
