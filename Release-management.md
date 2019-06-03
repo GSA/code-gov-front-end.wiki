@@ -8,6 +8,7 @@ This is our official process for releasing new versions.
 2. [Versioning](#versioning)
     1. [What is a release?](#what-is-a-release)
 3. [Release process](#release-process)
+    1. [Before you get started](#before-you-get-started)
     1. [Publishing a new release](#publishing-a-new-release)
 
 ## Principles
