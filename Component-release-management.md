@@ -1,5 +1,3 @@
-Component Release Management
-
 # @code.gov/* component release process
 
 This is our official process for releasing new versions of `@code.gov/*` components:
