@@ -1,4 +1,4 @@
-# @code.gov/* component release process
+# `@code.gov/*` component release process
 
 This is our official process for releasing new versions of `@code.gov/*` components:
 - [ ]  [`code-gov-about-page`](https://github.com/GSA/code-gov-about-page)
@@ -49,7 +49,7 @@ Example `> git checkout -b release-0.0.7 origin/master`
 
 ---
 
-#### Version the release with `npm`
+#### Version the release with npm
 
 `npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch. See the [`npm publish`](https://docs.npmjs.com/cli/publish) documentation for additional options.
 
