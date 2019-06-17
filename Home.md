@@ -1,6 +1,10 @@
-[Version control](https://github.com/GSA/code-gov-front-end/wiki/Version-control)  
-[Release management](https://github.com/GSA/code-gov-front-end/wiki/Release-management)  
-[Issue label glossary](https://github.com/GSA/code-gov-front-end/wiki/Issue-label-glossary)  
-[Developer guidelines](https://github.com/GSA/code-gov-front-end/wiki/Developer-guidelines)  
-[PR review](https://github.com/GSA/code-gov-front-end/wiki/Pull-requests)  
 [Communication channels](https://github.com/GSA/code-gov-front-end/wiki/Communication-channels)  
+[Component release management](https://github.com/GSA/code-gov-front-end/wiki/Component-release-management)
+[Developer guidelines](https://github.com/GSA/code-gov-front-end/wiki/Developer-guidelines)
+[Front end release management](https://github.com/GSA/code-gov-front-end/wiki/Front-end-release-management)
+[Git workflow](https://github.com/GSA/code-gov-front-end/wiki/Git-workflow)
+[Issue label glossary](https://github.com/GSA/code-gov-front-end/wiki/Issue-label-glossary)  
+[Pull requests](https://github.com/GSA/code-gov-front-end/wiki/Pull-requests)  
+[Version control](https://github.com/GSA/code-gov-front-end/wiki/Version-control)  
+
+  
