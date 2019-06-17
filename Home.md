@@ -1,4 +1,4 @@
-[Communication channels](https://github.com/GSA/code-gov-front-end/wiki/Communication-channels)  
+- [ ] [Communication channels](https://github.com/GSA/code-gov-front-end/wiki/Communication-channels)  
 [Component release management](https://github.com/GSA/code-gov-front-end/wiki/Component-release-management)
 [Developer guidelines](https://github.com/GSA/code-gov-front-end/wiki/Developer-guidelines)
 [Front end release management](https://github.com/GSA/code-gov-front-end/wiki/Front-end-release-management)
