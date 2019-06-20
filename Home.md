@@ -6,5 +6,6 @@
 - [ ] [Issue label glossary](https://github.com/GSA/code-gov-front-end/wiki/Issue-label-glossary)  
 - [ ] [Pull requests](https://github.com/GSA/code-gov-front-end/wiki/Pull-requests)  
 - [ ] [Version control](https://github.com/GSA/code-gov-front-end/wiki/Version-control)  
+- [ ] [Release Notes Template](https://github.com/GSA/code-gov-front-end/wiki/Release-Notes-Template)
 
   
