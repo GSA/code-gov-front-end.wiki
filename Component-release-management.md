@@ -1,13 +1,11 @@
 # `@code.gov/*` component release process
 
 This is our official process for releasing new versions of `@code.gov/*` components:
-- [ ]  [`code-gov-about-page`](https://github.com/GSA/code-gov-about-page)
 - [ ]  [`code-gov-api-client`](https://github.com/GSA/code-gov-api-client)
 - [ ]  [`cautious`](https://github.com/GSA/cautious)
 - [ ]  [`code-gov-font`](https://github.com/GSA/code-gov-font)
 - [ ]  [`code-gov-style`](https://github.com/GSA/code-gov-style)
 - [ ]  [`compliance-dashboard-web-component`](https://github.com/GSA/compliance-dashboard-web-component)
-- [ ]  [`code-gov-fscp-react-component`](https://github.com/GSA/code-gov-fscp-react-component)
 - [ ]  [`json-schema-validator-web-component`](https://github.com/GSA/json-schema-validator-web-component)
 - [ ]  [`json-schema-web-component`](https://github.com/GSA/json-schema-web-component)
 - [ ]  [`code-gov-site-map-generator`](https://github.com/GSA/code-gov-site-map-generator)
