@@ -1,5 +1,3 @@
-# `code-gov-front-end` release process
-
 This is our official process for releasing new versions of `code-gov-front-end`.
 
 ## Table of contents
