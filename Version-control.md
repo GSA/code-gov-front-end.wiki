@@ -1,5 +1,3 @@
-# Versioning
-
 [Semantic versioning](http://semver.org/) is a method of numbering release versions that
 aims to help users understand the implications of upgrading from one
 [release](#what-is-a-release) to another. Semantic version numbers take the
