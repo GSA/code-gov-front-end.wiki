@@ -1,5 +1,3 @@
-# `@code.gov/*` component release process
-
 This is our official process for releasing new versions of `@code.gov/*` components:
 - [ ]  [`code-gov-api-client`](https://github.com/GSA/code-gov-api-client)
 - [ ]  [`cautious`](https://github.com/GSA/cautious)
