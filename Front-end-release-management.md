@@ -37,6 +37,7 @@ See [Git Workflow](https://github.com/GSA/code-gov-front-end/wiki/Git-workflow) 
 - [ ]  In `code-gov-front-end`, run `npm run update-data`. This will copy the new versions of repos.json and tasks.json that were just generated (as well as the schema.json) from the `code-gov-data` remote repository into your local `code-gov-front-end` repository. Commit the changes. 
 - [ ]  **Publish new versions of any other components that have changed.** If any other components listed at the top of [Component Release Management](https://github.com/GSA/code-gov-front-end/wiki/Component-release-management) have changed since the last release of `code-gov-front-end`, follow the instructions in [Component Release Management](https://github.com/GSA/code-gov-front-end/wiki/Component-release-management) to publish new versions to npm and update the package.json of `code-gov-front-end` with the new version numbers.
 - [ ] Run `npm install` to download the new components. Commit the changes. 
+- [ ] **Regenerate the dependency_license.json file** by running the script `npm run licenses`. Commit the changes.
 - [ ] Commit these changes and submit a PR to merge it into master. Once this PR is merged, proceed to create a release branch.
 
 #### Create the release branch
