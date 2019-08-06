@@ -2,7 +2,7 @@ When deprecating a repository, you should complete the following tasks:
 
 - [ ] Update the README to indicate that the repo has been deprecated
 - [ ] Post and pin a new issue indicating that the repo has been deprecated
-- [ ] Close all PRs (and comment pointing people to the new repo if applicable)
+- [ ] Close all PRs and issues (and comment pointing people to the new repo if applicable)
 - [ ] Update the repo description to indicate that the repo has been deprecated
 - [ ] Remove any web hooks on Slack or other platforms
 - [ ] Add `deprecated` and `archived` tags to the repo
