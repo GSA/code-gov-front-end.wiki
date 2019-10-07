@@ -91,7 +91,7 @@ If you get the following error then run `npm login` to authenticate to npm.
 
 #### Create the release in GitHub
 
-- [ ]  In [GitHub releases](https://github.com/GSA/code-gov-front-end) select the release draft notes you had previously started or `Draft a new release`
+- [ ]  In [GitHub releases](https://github.com/GSA/code-gov-front-end) select the release draft notes you had previously started or `Draft a new release`. Use the template provided from the [wiki](https://github.com/GSA/code-gov-front-end/wiki/Release-Notes-Template).
 - [ ]  Add the `tag`: `v{{ version }}`
 - [ ]  Use `target`: `master`
 - [ ]  Add release notes to the body
