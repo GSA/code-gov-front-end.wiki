@@ -47,7 +47,6 @@ Example `> git checkout -b release-0.0.7 origin/master`
 - [ ]  In `code-gov-front-end`, run `npm run update-data`. This will copy the new versions of repos.json and tasks.json that were just generated (as well as the schema.json) from the `code-gov-data` remote repository into your local `code-gov-front-end` repository. Commit the changes. 
 - [ ]  **Publish new versions of any other components that have changed.** If any other components listed at the top of [Component Release Management](https://github.com/GSA/code-gov-front-end/wiki/Component-release-management) have changed since the last release of `code-gov-front-end`, follow the instructions in [Component Release Management](https://github.com/GSA/code-gov-front-end/wiki/Component-release-management) to publish new versions to npm and update the package.json of `code-gov-front-end` with the new version numbers.
 - [ ] Run `npm install` to download the new components. Commit the changes. 
-- [ ] **Regenerate the dependency_license.json file** by running the script `npm run licenses`. Commit the changes.
 - [ ] Commit these changes as you go through each step.
 
 
@@ -61,6 +60,8 @@ Example `> git checkout -b release-0.0.7 origin/master`
 - [ ]  **For major releases:** Run `npm version major --no-tag`.
 
 This bumps the version number in `package.json` and commits that change. It should echo back the new version number to your terminal command line. `git log` should show that new commit.
+
+- [ ] **Regenerate the dependency_license.json file** by running the script `npm run licenses`. Commit the changes.
 
 ---
 
