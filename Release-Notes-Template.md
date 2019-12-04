@@ -1,3 +1,5 @@
+Click `edit` on this page to copy all the formatting.
+
 ### 📝 Documentation
 ### ✅ Testing
 ### 🐛 Bug Fix
