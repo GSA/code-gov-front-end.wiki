@@ -8,7 +8,7 @@ The following standards and guidelines are used to guide development on this pro
 * Accessibility Standards: Meet all [WCAG 2.0 AA accessibility guidelines](https://www.w3.org/TR/WCAG20/) and conforms to the standards of Section 508 of the Rehabilitation Act. *Required
 * [Accessibility Guide](https://accessibility.digital.gov/)
 * Design Principles
-* Browser Support: We will officially support any browser above 2% usage as observed by analytics.usa.gov. Currently, this means that the Design System version 2.0 will support the newest versions of Chrome, Firefox, Safari, and Internet Explorer 11 and up.
+* Browser Support: We will officially support any browser above 2% usage as observed by analytics.usa.gov. 
 * [Automated Testing Playbook](https://18f.github.io/automated-testing-playbook/)
 * [Workflow Best Practices](https://github.com/18F/development-guide/tree/master/workflow)
 * Security Best Practices
