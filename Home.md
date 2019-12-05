@@ -6,7 +6,7 @@
 - [ ] [Generating dependency_licenses.json](https://github.com/GSA/code-gov-front-end/wiki/Generating-dependency_licenses.json)
 - [ ] [Git workflow](https://github.com/GSA/code-gov-front-end/wiki/Git-workflow)
 - [ ] [Issue label glossary](https://github.com/GSA/code-gov-front-end/wiki/Issue-label-glossary)  
-- [ ] [Pull requests](https://github.com/GSA/code-gov-front-end/wiki/Pull-requests)  
+- [ ] [Pull requests](https://github.com/GSA/code-gov-front-end/wiki/Pull-request-review-guidelines)  
 - [ ] [Version control](https://github.com/GSA/code-gov-front-end/wiki/Version-control)  
 - [ ] [Release Notes Template](https://github.com/GSA/code-gov-front-end/wiki/Release-Notes-Template)
 - [ ] [Add a blog post to the Home page](https://github.com/GSA/code-gov-front-end/wiki/Add-a-new-News-item-to-the-home-page)
