@@ -8,4 +8,5 @@
 * Does the contribution pass the Submission Guidelines?
 * Are functions as simple as possible? Ensure the functions are modular. Each function should do exactly one thing. This ensures a function is easy to test, understand, and review.
 * Does the code reduce any of our baseline measures in accessibility, performance, or SEO?
+* Do any tests need added?
 
