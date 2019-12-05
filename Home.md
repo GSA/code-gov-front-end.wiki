@@ -3,7 +3,6 @@
 - [ ] [Developer guidelines](https://github.com/GSA/code-gov-front-end/wiki/Developer-guidelines)
 - [ ] [Front end release management](https://github.com/GSA/code-gov-front-end/wiki/Front-end-release-management)
 - [ ] [Generating dependency_licenses.json](https://github.com/GSA/code-gov-front-end/wiki/Generating-dependency_licenses.json) 
-- [ ] [Version control](https://github.com/GSA/code-gov-front-end/wiki/Version-control)  
 - [ ] [Release Notes Template](https://github.com/GSA/code-gov-front-end/wiki/Release-Notes-Template)
 - [ ] [Add a blog post to the Home page](https://github.com/GSA/code-gov-front-end/wiki/Add-a-new-News-item-to-the-home-page)
 
