@@ -1,4 +1,5 @@
 - [ ] [Communication channels](https://github.com/GSA/code-gov-front-end/wiki/Communication-channels)  
+- [ ] [Repository Management](https://github.com/GSA/code-gov/blob/master/docs/repository_management.md)
 - [ ] [Component release management](https://github.com/GSA/code-gov-front-end/wiki/Component-release-management)
 - [ ] [Deprecating a repository](https://github.com/GSA/code-gov-front-end/wiki/Deprecating-a-repository)
 - [ ] [Developer guidelines](https://github.com/GSA/code-gov-front-end/wiki/Developer-guidelines)
