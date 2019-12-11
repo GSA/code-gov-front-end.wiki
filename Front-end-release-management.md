@@ -26,17 +26,6 @@ See [Git Workflow](https://github.com/GSA/code-gov-front-end/wiki/Git-workflow) 
 
 ### Publishing a new release
 
-⚠️ In these docs, `{{ version }}` should always be replaced with the semantic version number, i.e. `1.2.1` ⚠️
-
-#### Create the release branch
-
-- [ ]  Determine if the version is a **patch** (`#.#.#`), **minor** (`#.#.0`), or **major** (`#.0.0`) version
-- [ ]  Branch off master and use the branch name format `release-{{ version }}`:
-
-             git pull origin master
-             git checkout -b release-{{ version }} origin/master
-
-Example `> git checkout -b release-0.0.7 origin/master`
 
 ---
 #### Get started
@@ -49,7 +38,27 @@ Example `> git checkout -b release-0.0.7 origin/master`
 - [ ] Run `npm install` to download the new components. Commit the changes. 
 - [ ] Commit these changes as you go through each step.
 
+---
 
+⚠️ In these docs, `{{ version }}` should always be replaced with the semantic version number, i.e. `1.2.1` ⚠️
+
+#### Create the release branch
+
+- [ ]  Determine if the version is a **patch** (`#.#.#`), **minor** (`#.#.0`), or **major** (`#.0.0`) version
+- [ ]  Branch off master and use the branch name format `release-{{ version }}`:
+
+             git pull origin master
+             git checkout -b release-{{ version }} origin/master
+
+Example `> git checkout -b release-0.0.7 origin/master`
+
+
+
+#### Test the release
+Test all of the latest updates and release to staging
+
+- [ ] Follow the [testing instruction](https://github.com/GSA/code-gov-front-end#testing) to test the branch
+- [ ] Execute `CODE_GOV_RELATIVE_DIR='/dist/federalist-stag' CODE_GOV_BRANCH='federalist-stag' CODE_GOV_API_KEY='OC457325hyT6DpFm5HBBZ1i8SR6gtp5U2CdqtHZQ' npm run deploy-to-staging` to publish `federalist-stag` and deploy to production
 #### Version the release with `npm`
 
 `npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch. See the [`npm publish`](https://docs.npmjs.com/cli/publish) documentation for additional options.
