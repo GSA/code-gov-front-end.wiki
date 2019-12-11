@@ -90,6 +90,7 @@ You will next need to enter a Pull Request on `code-gov-front-end` to use this n
 - [ ]  Create a new branch of `code-gov-front-end` following our [Git Workflow](https://github.com/GSA/code-gov-front-end/wiki/Git-workflow)
 - [ ]  Open the package.json of `code-gov-front-end`
 - [ ]  Update the version number of the package(s) you just published to npm and GitHub
+- [ ]  Run `npm install` to update the `package-lock.json` file.
 - [ ]  Commit the changes and make a PR to master to update `code-gov-front-end` before the next deployment of the front end. In this PR, link to the component release notes.
 - [ ]  Add this PR title to the latest draft release notes for the front-end.
 ---
