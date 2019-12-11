@@ -57,10 +57,11 @@ Test all of the latest updates and release to staging
 
 - [ ] Follow the [testing instructions](https://github.com/GSA/code-gov-front-end#testing) to test the branch
 - [ ] Execute `CODE_GOV_RELATIVE_DIR='/dist/federalist-stag' CODE_GOV_BRANCH='federalist-stag' CODE_GOV_API_KEY='OC457325hyT6DpFm5HBBZ1i8SR6gtp5U2CdqtHZQ' npm run deploy-to-staging` to publish `federalist-stag` and deploy to staging  
+- [ ] Visit [staging](https://staging.code.gov/) to verify any changes you made
 
 *Note:*
 If you get the following error:
-```
+``
 fatal: Could not read from remote repository.
 
 Please make sure you have the correct access rights
