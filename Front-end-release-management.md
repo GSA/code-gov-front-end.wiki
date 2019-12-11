@@ -55,7 +55,7 @@ Example `> git checkout -b release-0.0.7 origin/master`
 #### Test the release
 Test all of the latest updates and release to staging
 
-- [ ] Follow the [testing instruction](https://github.com/GSA/code-gov-front-end#testing) to test the branch
+- [ ] Follow the [testing instructions](https://github.com/GSA/code-gov-front-end#testing) to test the branch
 - [ ] Execute `CODE_GOV_RELATIVE_DIR='/dist/federalist-stag' CODE_GOV_BRANCH='federalist-stag' CODE_GOV_API_KEY='OC457325hyT6DpFm5HBBZ1i8SR6gtp5U2CdqtHZQ' npm run deploy-to-staging` to publish `federalist-stag` and deploy to production
 #### Version the release with `npm`
 
