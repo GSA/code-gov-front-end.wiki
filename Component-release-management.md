@@ -81,14 +81,15 @@ If you get the following error then run `npm login` to authenticate to npm.
 - [ ]  Use `target`: `master`
 - [ ]  For any release of `code-gov-style` or major releases of another component, add release notes to the body and have at least one team member review the release notes
 - [ ]  Select `Publish release`
+This will publish the release on GitHub and display the release notes page. Leave this window open while you go to the next steps.
 
 ---
 
-#### Update the version number in the package.json of `code-gov-front-end`
-
+#### Update the `code-gov-front-end` to use this component version
+You will next need to enter a Pull Request on `code-gov-front-end` to use this new version of the component you just released. 
 - [ ]  Create a new branch of `code-gov-front-end` following our [Git Workflow](https://github.com/GSA/code-gov-front-end/wiki/Git-workflow)
 - [ ]  Open the package.json of `code-gov-front-end`
 - [ ]  Update the version number of the package(s) you just published to npm and GitHub
-- [ ]  Commit the changes and make a PR to master to update `code-gov-front-end` before the next deployment of the front end
-
+- [ ]  Commit the changes and make a PR to master to update `code-gov-front-end` before the next deployment of the front end. In this PR, link to the component release notes.
+- [ ]  Add this PR title to the latest draft release notes for the front-end.
 ---
