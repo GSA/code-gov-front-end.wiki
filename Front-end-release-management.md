@@ -62,7 +62,7 @@ Test all of the latest updates and release to staging
 
 *Note:*
 If you get the following error:
-``
+```
 fatal: Could not read from remote repository.
 
 Please make sure you have the correct access rights
