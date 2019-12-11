@@ -48,7 +48,7 @@ Example `> git checkout -b release-0.0.7 origin/master`
 - [ ] **Update the filters on the browse projects and open task pages.** Go through the “Setup instructions” and “Generating new filters” sections in the README of [`code-gov-data`](https://github.com/GSA/code-gov-data) to generate the filter options for the [browse projects page](http://localhost:8080/browse-projects?page=1&size=10&sort=data_quality) and the [open tasks page](http://localhost:8080/open-tasks?page=1&size=10).
 - [ ]  If you haven't created a branch for this release in `code-gov-front-end` yet, create the branch following the [branching instructions for releases](https://github.com/GSA/code-gov-front-end/wiki/Front-end-release-management#create-the-release-branch)
 - [ ]  In `code-gov-front-end`, run `npm run update-data`. This will copy the new versions of repos.json and tasks.json that were just generated (as well as the schema.json) from the `code-gov-data` remote repository into your local `code-gov-front-end` repository. Run `git status` to see what change were made. If there were changes, then commit those changes to the release branch. 
-- [ ] Run `npm install` to download the new components. Commit the changes. 
+- [ ] Run `npm install` to download the new components. Commit any changes. 
 - [ ] Commit these changes as you go through each step.
 
 ---
