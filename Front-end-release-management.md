@@ -56,7 +56,8 @@ Example `> git checkout -b release-0.0.7 origin/master`
 Test all of the latest updates and release to staging
 
 - [ ] Follow the [testing instructions](https://github.com/GSA/code-gov-front-end#testing) to test the branch
-- [ ] Execute `CODE_GOV_RELATIVE_DIR='/dist/federalist-stag' CODE_GOV_BRANCH='federalist-stag' CODE_GOV_API_KEY='OC457325hyT6DpFm5HBBZ1i8SR6gtp5U2CdqtHZQ' npm run deploy-to-staging` to publish `federalist-stag` and deploy to staging  
+- [ ] Execute `CODE_GOV_RELATIVE_DIR='/dist/federalist-stag' CODE_GOV_BRANCH='federalist-stag' CODE_GOV_API_KEY='OC457325hyT6DpFm5HBBZ1i8SR6gtp5U2CdqtHZQ' npm run deploy-to-staging` to publish `federalist-stag` and deploy to staging
+- [ ] This will push an update the federalist-stag branch on GitHub. [Federalist](https://federalistapp.18f.gov/) will build this branch. When federalist is done building the federalist-stag branch, you can view the updates to [staging](https://staging.code.gov/)
 - [ ] Visit [staging](https://staging.code.gov/) to verify any changes you made
 
 *Note:*
