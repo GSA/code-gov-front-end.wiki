@@ -12,10 +12,23 @@ This is our official process for releasing new versions of `@code.gov/*` compone
 
 ## Table of Contents
 
+1. [Testing](#testing)
 1. [Versioning](#versioning)
 2. [Release process](#release-process)
     1. [Git workflow](#git-workflow)
     2. [Publishing a new release](#publishing-a-new-release)
+
+## Testing
+These components are meant to be used with the [code-gov-front-end](https://github.com/GSA/code-gov-front-end) project. Please follow the [configuration settings](https://github.com/GSA/code-gov-front-end/blob/master/CONFIGURATION.md#style) for that project.
+
+## Link package to test components locally
+
+To test component changes on your local machine follow these steps to do so (examples uses the `code-gov-style` repo but this should be replaced with whichever component you are testing):
+1. Clone the latest version of the `code-gov-style` repository.
+2. Run `npm install` to install the dependencies required for the package in the `code-gov-style` directory.
+3. Run `npm link` in the root level of the `code-gov-style` directory on your local machine.
+4. On the `code-gov-front-end` [project](https://github.com/GSA/code-gov-front-end#getting-started), clone the repository and run `npm install` if you haven’t done this already.
+5. Run `npm link @code.gov/code-gov-style` in the root level of the code-gov-front-end directory on your local machine.  
 
 ## Versioning
 
