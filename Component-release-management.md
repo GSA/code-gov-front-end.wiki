@@ -35,7 +35,7 @@ Before you get started, close all running processes in the terminal.
 
 #### Create the release branch
 
-- [ ]  Determine if the version is a **patch** (`#.#.#`), **minor** (`#.#.0`), or **major** (`#.0.0`) version
+- [ ]  Determine the [semantic version](https://semver.org/) - **patch** (`#.#.#`), **minor** (`#.#.0`), **major** (`#.0.0`)
 - [ ]  Branch off master and use the branch name format `release-{{ version }}`:
 
              git pull origin master
