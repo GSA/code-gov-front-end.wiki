@@ -40,6 +40,9 @@ See [Git Workflow](https://github.com/GSA/code-gov-front-end/wiki/Git-workflow) 
 Example `> git checkout -b release-0.0.7 origin/master`
 
 ---
+**This is being refactored because of new Federalist release packaging. Updates coming soon!**
+**In order to deploy, the .env file will need to be edited to include the API key for production branch and/or staging.**
+
 #### Get started
 
 - [ ]  Close all running processes in the terminal.
