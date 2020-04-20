@@ -8,7 +8,7 @@ When a new blog post is published for code.gov (currently on [Medium](https://me
 1. Add the metadata for the News item you'd like to add in the `news` array in the site.json file as the first item (0th location) in the array. Items will be displayed on the home page in the order they are listed in this array. 
 1. Save these changes and view the home page in your local browser.
 1. When you're satisfied with the update, commit the site.json and news image file to the repository. 
-1. Run `npm run test --u` from the command line. This will run our test package and also update the [Jest snapshot](https://jestjs.io/docs/en/snapshot-testing#updating-snapshots) to use the new home page display.
+1. Run `npm run test -- -u` from the command line. This will run our test package and also update the [Jest snapshot](https://jestjs.io/docs/en/snapshot-testing#updating-snapshots) to use the new home page display.
 1. Commit the updated snapshot file. 
 1. Run `npm run test:cypress` from the command line. This will run our [end-to-end tests](https://github.com/GSA/code-gov-front-end#testing) to be sure no unexpected changes have happened. 
 1. Push your local branch to GitHub and submit a PR to merge the changes. After the PR is merged, code-gov-front-end must [release to production](https://github.com/GSA/code-gov-front-end/wiki/Front-end-release-management) in order for the News to update.
