@@ -3,9 +3,6 @@ This is our official process for releasing new versions of `@code.gov/*` compone
 - [ ]  [`cautious`](https://github.com/GSA/cautious)
 - [ ]  [`code-gov-font`](https://github.com/GSA/code-gov-font)
 - [ ]  [`code-gov-style`](https://github.com/GSA/code-gov-style)
-- [ ]  [`compliance-dashboard-web-component`](https://github.com/GSA/compliance-dashboard-web-component)
-- [ ]  [`json-schema-validator-web-component`](https://github.com/GSA/json-schema-validator-web-component)
-- [ ]  [`json-schema-web-component`](https://github.com/GSA/json-schema-web-component)
 - [ ]  [`code-gov-site-map-generator`](https://github.com/GSA/code-gov-site-map-generator)
 
 `code-gov-front-end` consumes all of these `@code.gov/*` packages through npm. Therefore, any component package that is updated between releases of `code-gov-front-end` must also be released, published to npm, and updated in the package.json of `code-gov-front-end` before deploying and publishing a new version of `code-gov-front-end`.
