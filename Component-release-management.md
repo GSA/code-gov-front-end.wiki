@@ -23,9 +23,9 @@ These components are meant to be used with the [code-gov-front-end](https://gith
 To test component changes on your local machine follow these steps to do so (examples uses the `code-gov-style` repo but this should be replaced with whichever component you are testing):
 1. Clone the latest version of the `code-gov-style` repository.
 2. Run `npm install` to install the dependencies required for the package in the `code-gov-style` directory.
-3. Run `npm link` in the root level of the `code-gov-style` directory on your local machine.
+3. Run `npm link` in the root level of the `code-gov-style` directory on your local machine. 
 4. On the `code-gov-front-end` [project](https://github.com/GSA/code-gov-front-end#getting-started), clone the repository and run `npm install` if you haven’t done this already.
-5. Run `npm link @code.gov/code-gov-style` in the root level of the code-gov-front-end directory on your local machine.  
+5. Run `npm link @code.gov/code-gov-style` in the root level of the code-gov-front-end directory on your local machine.  Look for sim link icon (@) in front-end @code-gov node_modules.
 
 ## Versioning
 
