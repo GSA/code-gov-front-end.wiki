@@ -99,10 +99,9 @@ This bumps the version number in `package.json` and commits that change. It shou
 
 - [ ]  Push the version branch up to GitHub
 - [ ]  Merge `release-{{ version }}` back in to the `master` branch
-- [ ] Run `git checkout master` and `git pull origin master` to update your local repository
-- [ ]  From master, execute `CODE_GOV_RELATIVE_DIR='/dist/federalist-prod' CODE_GOV_BRANCH='federalist-prod' CODE_GOV_API_KEY='OC457325hyT6DpFm5HBBZ1i8SR6gtp5U2CdqtHZQ' npm run deploy-to-production` to publish `federalist-prod` and deploy to production
-- [ ]  Wait for the deployment success message in your terminal
-- [ ]  Check that [Federalist](https://federalistapp.18f.gov) deployed the new release's site
+- [ ]  Run `git checkout master` and `git pull origin master` to update your local repository
+- [ ]  Merge Master into Production to release to https://code.gov.
+- [ ]  Check that all test's passed for new release's site (e.g., Federalist, Circle, Snyk)
 
 ---
 
