@@ -45,7 +45,7 @@ Before you get started, close all running processes in the terminal.
 
 #### Create the release branch
 
-- [ ]  Determine the [semantic version](https://semver.org/) - **patch** (`#.#.#`), **minor** (`#.#.0`), **major** (`#.0.0`)
+- [ ]  Determine the [semantic version](https://semver.org/) - **patch** (`#.#.#`), **minor** (`#.#.0`), **major** (`#.0.0`). (Note: Patch refers to bug fixes and dependency updates, Minor refers to feature changes or enhancements, and Major refers to changes that may cause a break in dependency in someone else's program.)
 - [ ]  Branch off master and use the branch name format `release-{{ version }}`:
 
              git pull origin master
