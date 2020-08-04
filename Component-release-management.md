@@ -1,8 +1,6 @@
 This is our official process for releasing new versions of `@code.gov/*` components:
 - [ ]  [`code-gov-api-client`](https://github.com/GSA/code-gov-api-client)
 - [ ]  [`cautious`](https://github.com/GSA/cautious)
-- [ ]  [`code-gov-font`](https://github.com/GSA/code-gov-font)
-- [ ]  [`code-gov-style`](https://github.com/GSA/code-gov-style)
 - [ ]  [`code-gov-site-map-generator`](https://github.com/GSA/code-gov-site-map-generator)
 
 `code-gov-front-end` consumes all of these `@code.gov/*` packages through npm. Therefore, any component package that is updated between releases of `code-gov-front-end` must also be released, published to npm, and updated in the package.json of `code-gov-front-end` before deploying and publishing a new version of `code-gov-front-end`.
