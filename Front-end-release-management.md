@@ -56,12 +56,13 @@ Example `> git checkout -b release-0.0.7 origin/master`
 ---
 
 #### Test the release
-Test all of the latest updates and release to staging.
+Test all of the latest updates and release to master.
 
-- [ ] Follow the [testing instructions](https://github.com/GSA/code-gov-front-end#testing) to test the branch. Merge changes into Staging.
-- [ ] After Staging passes all tests, create a PR and merge into Master to make sure both branches are in sync for future changes. (Note: Master should be the most recent code for the site.)
-- [ ] When Federalist is done building the site, you can view the updates to [staging](https://staging.code.gov/).
+- [ ] Follow the [testing instructions](https://github.com/GSA/code-gov-front-end#testing) to test the branch. Merge changes into master.
+- [ ] After master passes all tests, create a PR and merge into staging. (Note: Master should be the most recent code for the site.)
+- [ ] When Federalist is done building the site on staging, you can view the updates to [staging](https://staging.code.gov/).
 - [ ] Visit [staging](https://staging.code.gov/) to verify any changes you made.
+- [ ] When satisfied with changes on staging, create a PR from master to production.
 
 *Note:*
 If you get the following error:
