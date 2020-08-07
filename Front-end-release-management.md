@@ -83,6 +83,8 @@ and the repository exists.
 Follow the `Generating a new SSH key and adding it to the ssh-agent`(https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) instructions.
 #### Version the release with `npm`
 
+- [ ] **Regenerate the dependency_license.json file** by running the script `npm run licenses`. Commit the changes.
+
 `npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch. Version the front-end release but no longer need to publish the package to NPM.
 
 - [ ]  **For prerelease releases:** Run `npm version prerelease --no-tag`.
@@ -91,8 +93,6 @@ Follow the `Generating a new SSH key and adding it to the ssh-agent`(https://hel
 - [ ]  **For major releases:** Run `npm version major --no-tag`.
 
 This bumps the version number in `package.json` and commits that change. It should echo back the new version number to your terminal command line. `git log` should show that new commit.
-
-- [ ] **Regenerate the dependency_license.json file** by running the script `npm run licenses`. Commit the changes.
 
 ---
 
