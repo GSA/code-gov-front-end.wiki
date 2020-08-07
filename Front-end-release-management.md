@@ -83,7 +83,7 @@ and the repository exists.
 Follow the `Generating a new SSH key and adding it to the ssh-agent`(https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) instructions.
 #### Version the release with `npm`
 
-`npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch. See the [`npm publish`](https://docs.npmjs.com/cli/publish) documentation for additional options.
+`npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch. Version the front-end release but no longer need to publish the package to NPM.
 
 - [ ]  **For prerelease releases:** Run `npm version prerelease --no-tag`.
 - [ ]  **For patch releases:** Run `npm version patch --no-tag`.
@@ -103,19 +103,6 @@ This bumps the version number in `package.json` and commits that change. It shou
 - [ ]  Run `git checkout master` and `git pull origin master` to update your local repository
 - [ ]  Merge Master into Production to release to https://code.gov.
 - [ ]  Check that all test's passed for new release's site (e.g., Federalist, Circle, Snyk)
-
----
-
-#### Publish the release on npm
-
-- [ ]  Run `npm publish` to release the package to the npm directory
-- [ ]  Check that the new release was published to [npm](https://www.npmjs.com/settings/code.gov/packages)
-
-If you get the following error then run `npm login` to authenticate to npm.  
-
-     npm ERR! publish Failed PUT 401  
-     npm ERR! code E401  
-     npm ERR! You must be logged in to publish packages.
 
 ---
 
