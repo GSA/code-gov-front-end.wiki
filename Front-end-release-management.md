@@ -62,38 +62,6 @@ Test all of the latest updates and release to master.
 - [ ] Visit [staging](https://staging.code.gov/) to verify any changes you made.
 - [ ] When satisfied with changes on staging, create a PR from master to production.
 
-*Note:*
-If you get the following error:
-```
-fatal: Could not read from remote repository.
-
-Please make sure you have the correct access rights
-and the repository exists.
-
-    at ChildProcess.<anonymous> (/Users/josephcastle/Desktop/Development/DevCode/code-gov-front-end/node_modules/gh-pages/lib/git.js:42:16)
-    at ChildProcess.emit (events.js:200:13)
-    at maybeClose (internal/child_process.js:1021:16)
-    at Process.ChildProcess._handle.onexit (internal/child_process.js:283:5) {
-  code: 128,
-  message: 'Cloning into ' +
-    "'node_mod
-```
-Follow the `Generating a new SSH key and adding it to the ssh-agent`(https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) instructions.
-#### Version the release with `npm`
-
-- [ ] **Regenerate the dependency_license.json file** by running the script `npm run licenses`. Commit the changes.
-
-`npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch. Version the front-end release but no longer need to publish the package to NPM.
-
-- [ ]  **For prerelease releases:** Run `npm version prerelease --no-tag`.
-- [ ]  **For patch releases:** Run `npm version patch --no-tag`.
-- [ ]  **For minor releases:** Run `npm version minor --no-tag`.
-- [ ]  **For major releases:** Run `npm version major --no-tag`.
-
-This bumps the version number in `package.json` and commits that change. It should echo back the new version number to your terminal command line. `git log` should show that new commit.
-
----
-
 #### Deploy the release
 
 - [ ]  Push the version branch up to GitHub
